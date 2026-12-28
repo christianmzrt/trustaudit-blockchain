@@ -1,0 +1,15 @@
+{
+  "name": "trust-audit-workspace",
+  "version": "1.0.0",
+  "description": "Monorepo Workspace for TrustAudit Blockchain IT Audit Trail",
+  "scripts": {
+    "install:all": "npm --prefix blockchain install && npm --prefix backend install && npm --prefix frontend install",
+    "test:contract": "npm --prefix blockchain test",
+    "node:blockchain": "npm --prefix blockchain run node",
+    "deploy:local": "npm --prefix blockchain run deploy:local",
+    "seed": "npm --prefix backend run seed",
+    "backend": "npm --prefix backend run dev",
+    "frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build"
+  }
+}

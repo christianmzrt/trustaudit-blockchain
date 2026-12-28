@@ -1,0 +1,57 @@
+{
+  "network": "hardhat",
+  "chainId": 1337,
+  "measuredAt": "2026-12-23T01:48:14.235Z",
+  "solidityVersion": "0.8.20 (optimizer runs=200)",
+  "operations": [
+    {
+      "operation": "deploy(ITAuditTrail)",
+      "type": "write",
+      "gasUsed": 699158,
+      "latencyMs": 7.75,
+      "status": "SUCCESS"
+    },
+    {
+      "operation": "authorizeRecorder(staff)",
+      "type": "write",
+      "gasUsed": 47485,
+      "latencyMs": 3.58,
+      "status": "SUCCESS"
+    },
+    {
+      "operation": "recordAudit(id=1, deskripsi pendek)",
+      "type": "write",
+      "gasUsed": 117668,
+      "latencyMs": 2.3,
+      "status": "SUCCESS"
+    },
+    {
+      "operation": "recordAudit(id=2, deskripsi 2800+ char)",
+      "type": "write",
+      "gasUsed": 100568,
+      "latencyMs": 1.73,
+      "status": "SUCCESS"
+    },
+    {
+      "operation": "verifyAudit(id=1, hash asli)",
+      "type": "read (view)",
+      "gasUsed": 0,
+      "latencyMs": 2.51,
+      "status": "VALID (true)"
+    },
+    {
+      "operation": "verifyAudit(id=1, hash manipulasi)",
+      "type": "read (view)",
+      "gasUsed": 0,
+      "latencyMs": 1.12,
+      "status": "TAMPER DETECTED (false)"
+    },
+    {
+      "operation": "revokeRecorder(staff)",
+      "type": "write",
+      "gasUsed": 25693,
+      "latencyMs": 1.69,
+      "status": "SUCCESS"
+    }
+  ]
+}

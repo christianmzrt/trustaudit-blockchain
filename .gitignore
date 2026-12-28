@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+.env.local
+
+# Local Runtime Fallback Database
+backend/data/*.json
+
+# Hardhat & Blockchain Generated Artifacts
+blockchain/artifacts/
+blockchain/cache/
+blockchain/deployments/
+
+# Frontend Production Build
+frontend/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor & Diagram Temporary Backups
+*.bkp
+.$*
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini

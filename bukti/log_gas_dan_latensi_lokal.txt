@@ -1,0 +1,12 @@
+=== PENGUKURAN GAS & LATENSI SMART CONTRACT ITAuditTrail (HARDHAT LOCAL EVM) ===
+Waktu Uji : 2026-12-23T01:48:14.235Z
+Jaringan  : hardhat (Chain ID: 1337)
+Kompiler  : Solidity 0.8.20 (optimizer runs=200)
+
+deploy(ITAuditTrail)                       | write       | Gas:  699158 | Waktu:   7.75 ms | SUCCESS
+authorizeRecorder(staff)                   | write       | Gas:   47485 | Waktu:   3.58 ms | SUCCESS
+recordAudit(id=1, deskripsi pendek)        | write       | Gas:  117668 | Waktu:    2.3 ms | SUCCESS
+recordAudit(id=2, deskripsi 2800+ char)    | write       | Gas:  100568 | Waktu:   1.73 ms | SUCCESS
+verifyAudit(id=1, hash asli)               | read (view) | Gas:       0 | Waktu:   2.51 ms | VALID (true)
+verifyAudit(id=1, hash manipulasi)         | read (view) | Gas:       0 | Waktu:   1.12 ms | TAMPER DETECTED (false)
+revokeRecorder(staff)                      | write       | Gas:   25693 | Waktu:   1.69 ms | SUCCESS

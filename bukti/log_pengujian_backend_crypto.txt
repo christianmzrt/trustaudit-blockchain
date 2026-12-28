@@ -1,0 +1,9 @@
+=== PENGUJIAN FUNGSIONAL, RBAC, SHA-256, EIP-712 & TAMPER LAB (ISOLATED BACKEND TEST) ===
+Waktu Uji: 2026-12-23T01:48:20.117Z
+[PASS] T-BE-01 Create Audit + SHA-256 (Staf IT): status=201, auditId=#5, hashPrefix=0x924fe0abf80c..., waktu=5.30 ms
+[PASS] T-BE-02 RBAC Segregation of Duties (Auditor ditolak POST /audits): status=403
+[PASS] T-BE-03 RBAC Least Privilege (Staf IT ditolak melihat log Admin #3): status=403
+[PASS] T-BE-04 EIP-712 Non-Repudiation Sign & Verify: signer=0x556B...30dE, match=true, waktu=14.79 ms
+[PASS] T-BE-05 Tamper Lab (single_char): sha256Valid=false, avalanche=61/64 (95%), eip712Rejected=true, changedFields=deskripsi
+[PASS] T-BE-06 Tamper Lab (downgrade_risk): changedFields=tingkatRisiko,deskripsi, actorRecorded=admin@trustaudit.id
+[PASS] T-BE-07 Restore Baseline: sha256Valid=true, eip712RestoredValid=true

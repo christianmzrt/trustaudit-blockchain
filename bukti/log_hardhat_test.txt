@@ -1,0 +1,29 @@
+﻿
+
+  🛡️ ITAuditTrail Smart Contract Tests
+    1. Inisialisasi & Kepemilikan (Ownership)
+      √ Harus menetapkan deployer sebagai owner
+      √ Owner otomatis terdaftar sebagai authorized recorder
+      √ Total records awal harus 0
+    2. Pencatatan Audit Log (recordAudit)
+      √ Owner dapat mencatat hash audit baru dan memancarkan event AuditRecorded
+      √ Gagal jika wallet yang tidak terdaftar mencoba mencatat audit
+      √ Gagal jika auditId bernilai 0
+      √ Gagal jika auditId yang sama dicatatkan untuk kedua kalinya (Immutability)
+    3. Verifikasi Integritas Data (verifyAudit)
+      √ ✅ Harus mengembalikan isValid = TRUE jika data cocok dengan hash asli (38ms)
+      √ ❌ Harus mengembalikan isValid = FALSE jika data telah dimanipulasi (Tamper Detection)
+      √ Gagal jika memverifikasi ID yang belum pernah dicatatkan
+    4. Tata Kelola Hak Akses (Access Control)
+      √ Owner dapat memberikan otorisasi kepada staf TI
+      √ Owner dapat mencabut otorisasi staf TI
+      √ Gagal jika owner mencoba mencabut izin dirinya sendiri atau otorisasi alamat 0
+    5. Pengambilan Detail & Pemindahan Kepemilikan (getAuditRecord & transferOwnership)
+      √ getAuditRecord mengembalikan detail lengkap untuk ID yang ada dan exists=false jika tidak ada
+      √ Owner dapat memindahkan kepemilikan kontrak dan memancarkan OwnershipTransferred (53ms)
+      √ Gagal jika non-owner atau alamat 0 digunakan dalam transferOwnership
+
+
+  16 passing (2s)
+
+
